@@ -1,0 +1,13 @@
+:root {
+  --primary-bg: #ffffff;
+  --primary-text: #212529;
+}
+.dark {
+  --primary-bg: #1a1a1a;
+  --primary-text: #f8f9fa;
+}
+body {
+  background-color: var(--primary-bg);
+  color: var(--primary-text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
